@@ -6,7 +6,7 @@
 
 - Họ tên: Phan Trọng Hậu
 - MSSV (trùng `student.yaml`): 2A202603547
-- Email: haupk2003@gmail.com
+- Email: phantronghau.dev@gmail.com
 - Link repository: https://github.com/Phan-Trong-Hau/K5-Track2-DAY26-PhanTrongHau-2A202603547-LLMOps-AgentOps-Release-Observability
 - Dataset version: `ds-a16223d271` (main), `ds-6d54f7115a` (peak)
 - Hệ điều hành / Python: Linux / Python 3.12.3
