@@ -7,8 +7,8 @@
       "bundle_path": "release/bundles/v1.yaml",
       "model": "logix-mini",
       "commit_message": "v1 baseline production",
-      "created_at": "2026-12-12T07:17:09+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T07:53:03+00:00",
+      "langfuse_version": 1
     },
     {
       "version": 2,
@@ -16,8 +16,8 @@
       "bundle_path": "release/bundles/v2.yaml",
       "model": "logix-mini",
       "commit_message": "v2: thêm luật priority P1/P2/P3 rõ ràng (field yếu nhất ở baseline v1: priority 40%), luật escalate, định nghĩa từng category và một ví dụ",
-      "created_at": "2026-12-12T07:17:37+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T07:53:15+00:00",
+      "langfuse_version": 2
     },
     {
       "version": 3,
@@ -25,8 +25,8 @@
       "bundle_path": "release/bundles/v3-hotfix.yaml",
       "model": "logix-mini",
       "commit_message": "Câu trả lời tự nhiên, bớt máy móc cho đội CSKH",
-      "created_at": "2026-12-12T07:17:37+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T07:53:24+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,28 +37,28 @@
       "label": "production",
       "from": null,
       "to": 1,
-      "at": "2026-12-12T07:17:09+00:00",
+      "at": "2026-12-12T07:53:03+00:00",
       "reason": "bootstrap"
     },
     {
       "label": "production",
       "from": 1,
       "to": 2,
-      "at": "2026-12-12T07:17:37+00:00",
-      "reason": "gate PASS (rel-9f5a935484)"
+      "at": "2026-12-12T07:53:20+00:00",
+      "reason": "gate PASS (rel-7d7d947f11)"
     },
     {
       "label": "production",
       "from": 2,
       "to": 3,
-      "at": "2026-12-12T07:17:42+00:00",
+      "at": "2026-12-12T07:53:29+00:00",
       "reason": "override emergency-promotion-v1: Sales yêu cầu lên hotfix CSKH trong tối nay dù gate FAIL (INC-2612)"
     },
     {
       "label": "production",
       "from": 3,
       "to": 2,
-      "at": "2026-12-12T07:17:42+00:00",
+      "at": "2026-12-12T07:53:32+00:00",
       "reason": "rollback: Regression score 88.3% -> 66.7% sau override hotfix v3 (temperature 1.0) (INC-2612)"
     }
   ]

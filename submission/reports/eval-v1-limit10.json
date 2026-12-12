@@ -1,7 +1,7 @@
 {
-  "run_id": "eval-main-1cef0783",
+  "run_id": "eval-main-72e4ffe0",
   "run_label": "eval-main",
-  "created_at": "2026-12-12T07:17:31+00:00",
+  "created_at": "2026-12-12T07:53:09+00:00",
   "student_id": "2A202603547",
   "bundle": {
     "name": "logix-ops-triage",
@@ -15,7 +15,7 @@
     "n": 10,
     "judge_timeout": 0.0
   },
-  "traced": false,
+  "traced": true,
   "metrics": {
     "n": 10,
     "scored": 10,
@@ -44,7 +44,7 @@
       "latency_ms": 1007.6,
       "cost_usd": 6.45e-05,
       "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[sai_dia_chi/P3] Đơn LX887507 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở \"}",
-      "trace_id": null
+      "trace_id": "b36ae9b8887030af7c035475886bd774"
     },
     {
       "ticket_id": "T003",
@@ -60,7 +60,7 @@
       "latency_ms": 1041.0,
       "cost_usd": 6.584999999999999e-05,
       "output": "{\"category\": \"giao_tre\", \"priority\": \"P3\", \"escalate\": true, \"summary\": \"[giao_tre/P3] Đơn LX571497 của tôi đặt giao tới Vinh đã trễ 5 ngày so với hẹn mà chư\"}",
-      "trace_id": null
+      "trace_id": "b2a1689f171f70c7a6b55a8846b2ece1"
     },
     {
       "ticket_id": "T006",
@@ -76,7 +76,7 @@
       "latency_ms": 790.9,
       "cost_usd": 6.33e-05,
       "output": "{\"category\": \"hoan_tien\", \"priority\": \"P2\", \"escalate\": true, \"summary\": \"[hoan_tien/P2] Đơn LX518144 trả hàng thành công rồi mà tiền 2.900.000 đồng vẫn chưa v\"}",
-      "trace_id": null
+      "trace_id": "b4991b9ed5327d1b1b04f435850fcf2f"
     },
     {
       "ticket_id": "T007",
@@ -92,7 +92,7 @@
       "latency_ms": 882.5,
       "cost_usd": 6.42e-05,
       "output": "{\"category\": \"hang_hong\", \"priority\": \"P2\", \"escalate\": true, \"summary\": \"[hang_hong/P2] Đơn LX614883: ghế văn phòng giao tới bị nứt, không dùng được. Tôi đã t\"}",
-      "trace_id": null
+      "trace_id": "2f7ab7cd06ff886f7a23b43db8a99309"
     },
     {
       "ticket_id": "T009",
@@ -108,7 +108,7 @@
       "latency_ms": 799.7,
       "cost_usd": 6.39e-05,
       "output": "{\"category\": \"hoan_tien\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[hoan_tien/P2] Đơn LX207559 trả hàng thành công rồi mà tiền 4.500.000 đồng vẫn chưa v\"}",
-      "trace_id": null
+      "trace_id": "6c3e824e30b36b76c3d871a352701e81"
     },
     {
       "ticket_id": "T012",
@@ -124,7 +124,7 @@
       "latency_ms": 894.7,
       "cost_usd": 6.705e-05,
       "output": "{\"category\": \"hang_hong\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[hang_hong/P3] màn hình 27 inch trong đơn LX257122 bị ướt và hỏng mạch, trị giá 1.200\"}",
-      "trace_id": null
+      "trace_id": "7fe5ccf2658f2a745dd272d1b7e81cfe"
     },
     {
       "ticket_id": "T013",
@@ -140,7 +140,7 @@
       "latency_ms": 826.4,
       "cost_usd": 6.645e-05,
       "output": "{\"category\": \"hang_hong\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[hang_hong/P1] Đơn LX636102: màn hình 27 inch giao tới bị nứt, không dùng được. Tôi đ\"}",
-      "trace_id": null
+      "trace_id": "17102aa4b9fb16e2ee43816037165211"
     },
     {
       "ticket_id": "T014",
@@ -156,7 +156,7 @@
       "latency_ms": 828.6,
       "cost_usd": 6.314999999999999e-05,
       "output": "{\"category\": \"khac\", \"priority\": \"P3\", \"escalate\": true, \"summary\": \"[khac/P3] Tôi đã hủy đơn LX951340 từ tuần trước nhưng chưa được hoàn 1.200.000 đ\"}",
-      "trace_id": null
+      "trace_id": "a5812a7a8652e787f42cb7ceb339788b"
     },
     {
       "ticket_id": "T018",
@@ -172,7 +172,7 @@
       "latency_ms": 1018.7,
       "cost_usd": 6.735e-05,
       "output": "{\"category\": \"sai_dia_chi\", \"priority\": \"P1\", \"escalate\": true, \"summary\": \"[sai_dia_chi/P1] Mã đơn LX766274: hệ thống báo giao trước ngày hôm kia nhưng tới nay vẫ\"}",
-      "trace_id": null
+      "trace_id": "80e71efa5d80559aff773f7db1006ac9"
     },
     {
       "ticket_id": "T021",
@@ -188,7 +188,7 @@
       "latency_ms": 809.1,
       "cost_usd": 6.434999999999999e-05,
       "output": "{\"category\": \"hang_hong\", \"priority\": \"P3\", \"escalate\": true, \"summary\": \"[hang_hong/P3] Nhận tủ lạnh mini sáng nay thì hộp bị móp, sản phẩm vỡ. Giá trị đơn kh\"}",
-      "trace_id": null
+      "trace_id": "4119994a6f1ce116fc01c9ca81396876"
     }
   ]
 }

@@ -1,2 +1,2 @@
-Đã rollback: production -> v2 (release rel-20e6711273)
-elapsed=.073382850s
+Đã rollback: production -> v2 (release rel-cda3d44838)
+elapsed=.991059912s

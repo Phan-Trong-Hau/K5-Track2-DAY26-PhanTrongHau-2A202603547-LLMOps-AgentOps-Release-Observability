@@ -9,5 +9,5 @@ GATE (gate-v1): FAIL
   [OK ] cost_ratio               1.0000 <= 2.0
   - score_drop: 0.2167 không đạt <= 0.02
 
-=> BLOCKED | release rel-da522ca532 | candidate v3 | production hiện tại: v2
-   evidence: {'baseline': 'submission/reports/rel-da522ca532-baseline.json', 'candidate': 'submission/reports/rel-da522ca532-candidate.json', 'gate': 'submission/reports/rel-da522ca532-gate.json'}
+=> BLOCKED | release rel-eae5f710d0 | candidate v3 | production hiện tại: v2
+   evidence: {'baseline': 'submission/reports/rel-eae5f710d0-baseline.json', 'candidate': 'submission/reports/rel-eae5f710d0-candidate.json', 'gate': 'submission/reports/rel-eae5f710d0-gate.json'}
