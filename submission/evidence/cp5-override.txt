@@ -1,0 +1,2 @@
+=> OVERRIDE-PROMOTED | release rel-227ff1cd7b | candidate v3 | production hiện tại: v3
+   evidence: {'baseline': 'submission/reports/rel-227ff1cd7b-baseline.json', 'candidate': 'submission/reports/rel-227ff1cd7b-candidate.json', 'gate': 'submission/reports/rel-227ff1cd7b-gate.json'}

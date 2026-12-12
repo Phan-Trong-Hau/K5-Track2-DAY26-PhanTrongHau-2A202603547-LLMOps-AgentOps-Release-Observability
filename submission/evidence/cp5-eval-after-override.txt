@@ -1,0 +1,4 @@
+v3-hotfix.yaml [sha256:5d4649c3d2f4cb57] dataset ds-a16223d271
+  n=20 (chấm 20, coverage 100.0%) | score 66.7% [cat 80.0%, pri 50.0%, esc 70.0%] | json_valid 95.0% | tool_err 0.0% | p95 1126 ms | cost/item $0.000091
+  report: /home/ryanphan/Workspaces/ai_action/labs/K5-Track2-DAY26-PhanTrongHau-2A202603547-LLMOps-AgentOps-Release-Observability/submission/reports/eval-v3-hotfix-5d4649c3.json
+  (không gửi trace lên Langfuse)
